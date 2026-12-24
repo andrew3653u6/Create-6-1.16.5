@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "P P",
+    "PPP",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "item": "create6addon:cardboard"
+    }
+  },
+  "result": {
+    "item": "create6addon:cardboard_chestplate",
+    "count": 1
+  }
+}

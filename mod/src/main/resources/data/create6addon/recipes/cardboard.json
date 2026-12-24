@@ -1,0 +1,13 @@
+{
+  "type": "create:pressing",
+  "ingredients": [
+    {
+      "item": "create6addon:pulp"
+    }
+  ],
+  "results": [
+    {
+      "item": "create6addon:cardboard"
+    }
+  ]
+}

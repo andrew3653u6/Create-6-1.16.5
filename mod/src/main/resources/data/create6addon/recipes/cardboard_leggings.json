@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "P P",
+    "P P"
+  ],
+  "key": {
+    "P": {
+      "item": "create6addon:cardboard"
+    }
+  },
+  "result": {
+    "item": "create6addon:cardboard_leggings",
+    "count": 1
+  }
+}

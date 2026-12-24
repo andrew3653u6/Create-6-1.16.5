@@ -1,0 +1,12 @@
+{
+  "item.create6addon.pulp": "Pulp",
+  "item.create6addon.cardboard": "Cardboard",
+  "item.create6addon.cardboard_sword": "Cardboard Sword",
+  "item.create6addon.cardboard_helmet": "Cardboard Helmet",
+  "item.create6addon.cardboard_chestplate": "Cardboard Chestplate",
+  "item.create6addon.cardboard_leggings": "Cardboard Leggings",
+  "item.create6addon.cardboard_boots": "Cardboard Boots",
+  "block.create6addon.cardboard_block": "Cardboard Block",
+  "block.create6addon.bound_cardboard_block": "Bound Cardboard Block",
+  "itemGroup.create6addon": "Create 6 Addon"
+}

@@ -1,0 +1,26 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "tag": "create6addon:pulpifiable"
+    },
+    {
+      "tag": "create6addon:pulpifiable"
+    },
+    {
+      "tag": "create6addon:pulpifiable"
+    },
+    {
+      "tag": "create6addon:pulpifiable"
+    },
+    {
+      "fluid": "minecraft:water",
+      "amount": 250
+    }
+  ],
+  "results": [
+    {
+      "item": "create6addon:pulp"
+    }
+  ]
+}

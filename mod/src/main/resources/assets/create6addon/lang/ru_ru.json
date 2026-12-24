@@ -1,0 +1,12 @@
+{
+  "item.create6addon.pulp": "Пульпа",
+  "item.create6addon.cardboard": "Картон",
+  "item.create6addon.cardboard_sword": "Картонный меч",
+  "item.create6addon.cardboard_helmet": "Картонный шлем",
+  "item.create6addon.cardboard_chestplate": "Картонный нагрудник",
+  "item.create6addon.cardboard_leggings": "Картонные поножи",
+  "item.create6addon.cardboard_boots": "Картонные ботинки",
+  "block.create6addon.cardboard_block": "Картонный блок",
+  "block.create6addon.bound_cardboard_block": "Связанный картонный блок",
+  "itemGroup.create6addon": "Create 6 дополнение"
+}
